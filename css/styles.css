@@ -1,0 +1,598 @@
+@font-face {
+  font-family: "Euclid Circular B";
+  src: url("../assets/fonts/EuclidCircularB-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Euclid Circular B";
+  src: url("../assets/fonts/EuclidCircularB-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Euclid Circular B";
+  src: url("../assets/fonts/EuclidCircularB-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Euclid Circular B";
+  src: url("../assets/fonts/EuclidCircularB-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Euclid Circular B";
+  src: url("../assets/fonts/EuclidCircularB-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Cross-fade between pages, where the browser supports it. */
+@view-transition { navigation: auto; }
+
+:root {
+  --bg: #000;
+  --text: #d7d6d5;
+  --text-dim: #d7d6d580;
+  --accent: #fe5b29;
+  --line: #ffffff80;
+  --footer: #181818;
+  --nav-width: 239px;
+  --gutter: 64px;
+  --column-gap: 74px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-slide: cubic-bezier(0.45, 0, 0.2, 1);
+  --slide-distance: 64px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, p { margin: 0; font-weight: inherit; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 20px/1.25 "Euclid Circular B", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+[tabindex="-1"]:focus { outline: none; }
+
+/* ---------- Layout ---------- */
+
+.home { display: flex; align-items: flex-start; }
+
+.side-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: var(--nav-width);
+  height: 100vh;
+  height: 100dvh;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text-dim);
+  font-size: 14px;
+  line-height: 18px;
+}
+.side-nav .is-bright { color: var(--text); }
+.side-nav__links,
+.side-nav__projects { display: flex; flex-direction: column; align-items: flex-start; }
+.side-nav a { cursor: pointer; transition: color 0.3s var(--ease); }
+.side-nav__projects a { color: #d7d6d540; }
+.side-nav__links a[aria-current] { color: var(--text); }
+
+.work-container { flex: 1; min-width: 0; }
+
+/* ---------- Intro ---------- */
+
+.intro { padding: 75px var(--gutter) 24px; margin-bottom: 10px; }
+.intro h1 { font-size: 64px; font-weight: 500; line-height: 81px; margin-bottom: 16px; }
+.intro p { max-width: 679px; font-size: 24px; line-height: 30px; }
+
+/* ---------- Projects ---------- */
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 503px));
+  align-content: start;
+  gap: 30px var(--column-gap);
+  padding-right: 24px;
+  /* Guarantees enough page below for "Work" to reach the top of the window. */
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.project {
+  display: block;
+  padding: 108px var(--gutter) 36px;
+  border-bottom: 1px solid var(--line);
+  color: var(--text-dim);
+  font-size: 16px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: color 0.3s var(--ease);
+}
+.project h2 {
+  color: var(--text);
+  font-size: inherit;
+  font-weight: 500;
+  transition: color 0.3s var(--ease);
+}
+
+.project__media {
+  position: relative;
+  aspect-ratio: 375 / 417;
+  margin-bottom: 24px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+}
+.project__media img,
+.project__media video {
+  position: absolute;
+  height: auto;
+  transition: transform 0.8s var(--ease), opacity 0.6s ease;
+}
+
+/* Positions are the Figma values as percentages of the 375 x 417 tile. */
+.project__media--phones img { width: 39.45%; }
+.project__media--phones .back  { left: 40.16%; top: 11.46%; }
+.project__media--phones .front { left: 20.39%; top: 5.76%; }
+
+.project__media--flips img { width: 57.91%; }
+.project__media--flips .back  { left: 35.69%; top: 27.42%; }
+.project__media--flips .front { left: 6.4%; top: 13.05%; }
+
+.project__media--memories > * { width: 35.49%; border-radius: 7.51% / 3.06%; }
+.project__media--memories .back  { left: 43.99%; top: 15.86%; }
+.project__media--memories .front { left: 20.52%; top: 5.76%; }
+
+.project__media--people img {
+  width: 35.78%;
+  aspect-ratio: 134.18 / 327.6;
+  object-fit: cover;
+  border: 1px solid #000fff80;
+  border-radius: 14.9% / 6.11%;
+}
+.project__media--people .back  { left: 41.1%; top: 15.72%; }
+.project__media--people .front { left: 23.12%; top: 5.76%; }
+
+.project__media--expressions > * { width: 40.46%; }
+.project__media--expressions .back  { left: 39.94%; top: 17.44%; border-radius: 6.59% / 3.12%; }
+.project__media--expressions .front { left: 19.61%; top: 5.76%; border-radius: 13.18% / 6.24%; }
+
+.project__media--ui > * { width: 41.63%; border-radius: 6.41% / 3.03%; }
+.project__media--ui .back  { left: 37.7%; top: 15.16%; }
+.project__media--ui .front { left: 20.67%; top: 5.76%; aspect-ratio: 156.12 / 329.58; object-fit: cover; border: 1px solid #8683b4; }
+
+.project__media--full,
+.project__media--wide,
+.project__media--appless { background: #111; }
+.project__media--appless img { left: -46.13%; top: 0; width: 192.27%; height: 100%; object-fit: cover; }
+.project__media--full img,
+.project__media--full video { left: -10.13%; top: -4.08%; width: 120.27%; }
+.project__media--wide img,
+.project__media--wide video { left: -5.1%; top: -2.64%; width: 110.2%; }
+
+/* ---------- About + Experiences ---------- */
+
+.details {
+  margin-top: 80px;
+  padding-right: 24px;
+}
+.detail {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  padding: 24px 0 24px var(--gutter);
+}
+.detail + .detail { margin-top: 80px; }
+.detail h2 { padding: 10px 0; font-size: 16px; font-weight: 500; line-height: 20px; }
+.bio { display: grid; gap: 36px; padding: 10px 0; }
+
+.experiences {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 10px 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 18px;
+}
+.experiences li {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.records { display: grid; gap: 50px; padding: 10px 0; font-size: 14px; line-height: 18px; }
+.records ul { margin: 0; padding: 0; list-style: none; }
+.records > ul { display: grid; gap: 10px; }
+.records > ul > li { display: grid; gap: 2px; padding: 16px 0; border-top: 1px solid var(--line); }
+.records li ul { padding-left: 21px; list-style: disc; }
+.dim { color: var(--text-dim); }
+
+/* ---------- Contact ---------- */
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 10px;
+  border-top-left-radius: 40px;
+  padding: 75px var(--gutter) 200px;
+  background: var(--footer);
+}
+.contact h2 { font-size: 36px; line-height: 46px; }
+.contact a {
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: underline;
+  transition: color 0.3s var(--ease);
+}
+
+/* ---------- Project pages ---------- */
+
+.study__hero { padding: 75px var(--gutter); }
+.study__date { margin-bottom: 16px; font-size: 14px; line-height: 18px; letter-spacing: 0.5em; }
+.study h1 { margin-bottom: 16px; font-size: 42px; font-weight: 700; line-height: 53px; }
+.study__text { display: grid; gap: 16px; max-width: 679px; font-size: 16px; line-height: 20px; }
+
+.study__section { margin-top: 10px; padding: 24px var(--gutter); }
+.study h2 {
+  display: flex;
+  gap: 34px;
+  margin-bottom: 16px;
+  padding: 10px 0;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 41px;
+}
+.study__row { display: flex; gap: 32px; align-items: flex-start; }
+.study__row--center { align-items: center; }
+.study__row p { flex: 0 1 497px; font-size: 16px; line-height: 20px; }
+.study__row--figure p { flex-basis: 320px; }
+.study img { display: block; max-width: 100%; height: auto; transition: opacity 0.6s ease; }
+
+.study__screens { display: grid; grid-template-columns: repeat(4, 200px); gap: 42px; margin-top: 92px; }
+.study__screens figure { min-height: 597px; margin: 0; padding-bottom: 23px; border-bottom: 1px solid var(--line); }
+.study__screens img { width: 100%; }
+.study__screens figcaption { margin-top: 16px; font-size: 14px; line-height: 18px; }
+
+.study__section--tasks { padding-bottom: 92px; }
+.study__row--phones { gap: 42px; align-items: center; min-height: 529px; margin-top: 92px; }
+.study__row--slideshow { min-height: 670px; }
+.study__copy { display: grid; flex: 0 1 497px; gap: 16px; }
+.study__pair { display: flex; gap: 42px; }
+.study__pair img { width: 200px; min-width: 0; }
+
+/* Diagrams. The rules here are the finished picture; the ":not(.is-playing)"
+   rules are where each piece starts. main.js adds the class once, on first view,
+   and every piece transitions into place and stays there. */
+.diagram { display: block; flex: none; max-width: 100%; height: auto; overflow: visible; }
+.diagram text { fill: #fff; font-weight: 500; }
+.diagram .line { fill: none; stroke: #fff; stroke-dasharray: 1 2; }
+
+.diagram--layers { width: 465px; margin: 10px 16px; }
+.diagram--layers text { font-size: 66px; letter-spacing: 0.12em; }
+.diagram--layers .line { stroke-width: 8; transition: stroke-dashoffset var(--time) var(--ease-slide) var(--start); }
+.diagram--layers .head { fill: #fff; transition: transform var(--time) var(--ease-slide) var(--start), opacity 0.15s linear var(--start); }
+.diagram--layers .card { fill: url(#layer-app); stroke: #ffdf9e; stroke-width: 3; transform: translateX(var(--x)); transition: transform 1s var(--ease) calc(0.2s + var(--i) * 0.16s), opacity 0.5s ease calc(0.2s + var(--i) * 0.16s); }
+.diagram--layers .apps { transition: opacity 0.6s ease 0.2s; }
+.diagram--layers .layer { stroke-width: 3; transition: opacity 0.7s ease var(--start); }
+.diagram--layers .layer text { stroke: none; }
+.layer--ai { --start: 2.6s; fill: url(#layer-ai); stroke: #f0d4ff; }
+.layer--lock { --start: 3.6s; fill: url(#layer-screen); stroke: #cfe2ff; }
+.layer--aod { --start: 4.4s; fill: url(#layer-screen); stroke: #cfe2ff; }
+.diagram .feed { --start: 1.7s; --time: 1.2s; }
+.diagram .to-lock { --start: 3.2s; --time: 0.6s; }
+.diagram .to-aod { --start: 4s; --time: 0.6s; }
+
+.js .diagram:not(.is-playing) .line { stroke-dashoffset: 1; }
+.js .diagram--layers:not(.is-playing) .head { opacity: 0; transform: translateY(var(--from)); }
+.js .diagram--layers:not(.is-playing) .card { opacity: 0; transform: translateX(-160px); }
+.js .diagram--layers:not(.is-playing) .apps { opacity: 0; }
+.js .diagram--layers:not(.is-playing) .layer { opacity: 0.3; }
+
+.diagram--categories { width: 612px; }
+.diagram--categories text { font-size: 14px; text-anchor: middle; }
+.diagram--categories rect { fill: #d796ff40; stroke: #ffffff38; }
+.diagram--categories .source rect { fill: #ffbd3057; }
+.diagram--categories .source { transition: opacity 0.6s ease; }
+.diagram--categories g { --start: calc(0.6s + var(--i) * 0.55s); }
+.diagram--categories .line { transition: stroke-dashoffset 0.6s var(--ease-slide) var(--start); }
+.diagram--categories .category { transition: opacity 0.6s ease var(--start), transform 0.7s var(--ease) var(--start); }
+.diagram--categories .tip { fill: #fff; transition: opacity 0.15s linear calc(var(--start) + 0.5s); }
+
+.js .diagram--categories:not(.is-playing) :is(.source, .category, .tip) { opacity: 0; }
+.js .diagram--categories:not(.is-playing) .category { transform: translateX(36px); }
+
+/* Gemini page pieces. */
+.study__lead { display: flex; gap: 24px; align-items: flex-start; margin-top: 10px; padding: 24px var(--gutter); }
+.study__lead > img { flex: 0 1 688px; min-width: 0; }
+.study__copy--loose { gap: 32px; }
+.study__lead .study__copy, .study__copy--narrow { font-size: 16px; line-height: 20px; }
+.study__copy--narrow { flex-basis: 322px; gap: 10px; }
+.study__copy h3 { font-size: 16px; font-weight: 600; line-height: 20px; }
+.study strong { font-weight: 500; }
+.study__row--feature { gap: 42px; align-items: center; margin-top: 92px; }
+.study__row--feature > img { flex: 0 1 684px; min-width: 0; }
+.study__screens--wide { grid-template-columns: repeat(4, minmax(0, 260px)); }
+.study__screens--wide figure { min-height: 0; padding-bottom: 24px; }
+.study__screens figcaption p + p { margin-top: 0; }
+.study__strip { display: flex; gap: 42px; align-items: flex-start; margin-top: 92px; }
+.study__strip img { flex: 0 1 auto; min-width: 0; }
+.study__strip--art { gap: 56px; align-items: center; margin-top: 62px; }
+.study__strip--pair img { flex: 0 1 566px; }
+.study__video { display: flex; justify-content: center; margin-top: 10px; padding: 24px var(--gutter); }
+.study__video video { display: block; width: 1152px; max-width: 100%; height: auto; aspect-ratio: 1152 / 677; border-radius: 20px; background: #000; object-fit: cover; }
+.study__note { max-width: 497px; margin-top: 16px; font-size: 16px; line-height: 20px; }
+
+/* Captions sit on and beside the picture at the positions drawn in Figma. */
+.modes { position: relative; width: 996px; max-width: 100%; margin: 92px 0 0; }
+.modes img { width: 81.22%; }
+.modes figcaption { font-size: 14px; line-height: 20px; }
+.modes figcaption p { position: absolute; }
+.modes figcaption p:nth-child(1) { top: 71.2%; left: 2%; width: 20.9%; text-align: center; }
+.modes figcaption p:nth-child(2) { top: 51.5%; left: 42.8%; width: 14.1%; }
+.modes figcaption p:nth-child(3) { top: 33.4%; left: 82.9%; width: 17.1%; }
+.modes figcaption p:nth-child(4) { top: 87.9%; left: 82.9%; width: 17.1%; }
+.modes strong { color: var(--accent); }
+
+.study__figure { margin-top: 10px; padding-left: var(--gutter); }
+/* The drawing area is wider than the pictures so the labels on both sides always
+   fit inside it; the negative margin puts the pictures back on the page's left edge. */
+.diagram--stack { width: 1360px; max-width: calc(100% + 64px); margin-left: -64px; }
+.diagram--stack text { fill: var(--text); font-size: 14px; font-weight: 400; }
+.diagram--stack .accent { fill: var(--accent); }
+.diagram--stack .medium { font-weight: 500; }
+.diagram--stack .line { stroke-width: 2; transition: stroke-dashoffset var(--time) var(--ease-slide) var(--start); }
+.diagram--stack .tip { fill: none; stroke: #fff; stroke-width: 2; transition: opacity 0.15s linear calc(var(--start) + var(--time) - 0.15s); }
+.diagram--stack .dot { fill: #fff; transition: opacity 0.3s ease var(--start); }
+.diagram--stack .step { transition: opacity 0.7s ease var(--start), transform 0.9s var(--ease) var(--start); }
+.js .diagram--stack:not(.is-playing) :is(.step, .tip, .dot) { opacity: 0; }
+.js .diagram--stack:not(.is-playing) .step { transform: translateY(48px); }
+.js .diagram--stack:not(.is-playing) .step--side { transform: translateX(60px); }
+.js .diagram--stack:not(.is-playing) .step--still { transform: none; }
+.diagram-legend { display: none; margin-top: 16px; padding: 0; list-style: none; font-size: 14px; line-height: 20px; }
+.diagram-legend strong { color: var(--accent); font-weight: 400; }
+
+/* Slides are stacked in one grid cell, so the tallest caption sets the height
+   and the line underneath never moves. main.js swaps the classes. */
+.slideshow { flex: none; width: 203px; margin: 0; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.slideshow__images,
+.slideshow__captions { display: grid; }
+.slideshow__number { display: inline-grid; color: var(--text); font-variant-numeric: tabular-nums; }
+.slideshow__images > *,
+.slideshow__captions > *,
+.slideshow__number > * { grid-area: 1 / 1; opacity: 0; }
+.slideshow__captions { margin-top: 16px; font-size: 14px; line-height: 18px; }
+
+.slideshow__images > * { transform: translateX(var(--slide-distance)); }
+.slideshow__images > .is-active { opacity: 1; transform: none; transition: opacity 0.7s ease 0.1s, transform 0.8s var(--ease-slide); }
+.slideshow__images > .is-leaving { transform: translateX(calc(var(--slide-distance) * -1)); transition: opacity 0.5s ease, transform 0.8s var(--ease-slide); }
+.slideshow__captions > .is-active,
+.slideshow__number > .is-active { opacity: 1; transition: opacity 0.4s ease 0.4s; }
+.slideshow__captions > .is-leaving,
+.slideshow__number > .is-leaving { transition: opacity 0.4s ease; }
+
+.slideshow__status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  color: var(--text-dim);
+  font-size: 14px;
+  line-height: 18px;
+}
+/* The outline stays put while the wedge inside it runs down. */
+.slideshow__timer { width: 16px; height: 16px; fill: none; stroke: var(--line); transform: rotate(-90deg); }
+.slideshow__timer .wedge { stroke-width: 5; stroke-dasharray: 1 1; stroke-dashoffset: 2; }
+
+.study__footer { margin-top: 7px; padding: 24px var(--gutter) 42px; border-top-left-radius: 40px; background: var(--footer); }
+.study__footer--spaced { margin-top: 80px; }
+.recap { display: grid; grid-template-columns: repeat(3, minmax(0, 316px)); gap: 24px; }
+.recap > div { padding-top: 24px; border-top: 1px solid var(--line); font-size: 16px; line-height: 20px; }
+.recap h3 { margin: 0 0 10px; font-size: inherit; font-weight: 600; }
+
+.project-nav { display: flex; gap: 32px; margin-top: 92px; }
+.project-nav a {
+  position: relative;
+  width: 90px;
+  padding: 9px 0;
+  border-radius: 19px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: color 0.3s var(--ease), background-color 0.3s var(--ease);
+}
+/* Two outlines: the resting one fades out while a new one draws itself in.
+   SVG draws clockwise from the top left, so Previous is mirrored. */
+.project-nav svg { position: absolute; inset: 0; width: 90px; height: 38px; fill: none; stroke: var(--line); pointer-events: none; }
+.project-nav [rel="prev"] svg { transform: scaleX(-1); }
+.project-nav .outline { transition: opacity 0.3s var(--ease); }
+.project-nav .outline-draw { stroke-dasharray: 1 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset 0.7s var(--ease-slide), opacity 0.2s linear 0.5s; }
+
+/* ---------- Hover ---------- */
+
+@media (hover: hover) {
+  .side-nav a:hover,
+  .contact a:hover { color: var(--accent); }
+
+  .project-nav a:hover { background-color: var(--accent); color: #000; font-weight: 500; }
+  .project-nav a:hover .outline { opacity: 0; }
+  .project-nav a:hover .outline-draw { stroke-dashoffset: 0; opacity: 1; transition-delay: 0s; transition-duration: 0.7s, 0s; }
+
+  .project:hover { color: var(--text); }
+  .project:hover h2 { color: var(--accent); }
+  .project:hover .back { transform: translate(2.5%, 1.5%); }
+  .project:hover .front { transform: translate(-2.5%, -1.5%); }
+  .project:hover .project__media--full > *,
+  .project:hover .project__media--wide > *,
+  .project:hover .project__media--appless > * { transform: scale(1.04); }
+}
+
+/* ---------- Entrance + lazy-load fades ---------- */
+
+.js [data-reveal] {
+  opacity: 0;
+  translate: 0 32px;
+  transition: opacity 0.9s var(--ease) var(--delay, 0ms),
+              translate 0.9s var(--ease) var(--delay, 0ms),
+              color 0.3s var(--ease);
+}
+.js [data-reveal].is-visible { opacity: 1; translate: none; }
+
+.js .project__media img:not(.is-loaded),
+.js .study img:not(.is-loaded),
+.project__media video:not(.is-playing) { opacity: 0; }
+
+/* ---------- Smaller screens (not in the Figma file yet) ---------- */
+
+/* Laptops: three across, with cards and gutters scaling down together. */
+@media (max-width: 1919px) {
+  :root {
+    --gutter: clamp(32px, calc(32px + (100vw - 1280px) * 0.05), 64px);
+    --column-gap: clamp(30px, calc(30px + (100vw - 1280px) * 0.06875), 74px);
+  }
+}
+
+@media (max-width: 1727px) {
+  .experiences li { grid-template-columns: 1.4fr 1.05fr 0.8fr; column-gap: 12px; }
+}
+
+@media (max-width: 1279px) {
+  .side-nav__projects { display: none; }
+  .study__section { padding-right: var(--gutter); }
+  .study__row { flex-wrap: wrap; }
+  .study__lead { flex-wrap: wrap; }
+  .study__figure { padding-right: var(--gutter); }
+  .diagram--stack { max-width: 100%; margin-left: 0; }
+  .diagram--stack text { font-size: 18px; }
+  .study__row--feature { margin-top: 64px; }
+  .study__strip { flex-wrap: wrap; gap: 24px; margin-top: 64px; }
+  .study__strip--story img { flex-basis: calc(25% - 18px); }
+  .modes { width: 809px; margin-top: 64px; }
+  .modes img { width: 100%; }
+  .modes figcaption { display: grid; gap: 12px; margin-top: 16px; max-width: 497px; }
+  .modes figcaption p { position: static; width: auto !important; text-align: left !important; }
+  .study__section--tasks { padding-bottom: 24px; }
+  .study__row--phones { min-height: 0; margin-top: 32px; }
+  .study__screens figure { min-height: 0; }
+  .study__footer, .study__footer--spaced { margin-top: 40px; }
+  .study__screens { grid-template-columns: repeat(4, minmax(0, 200px)); gap: 24px; margin-top: 64px; }
+  .study__screens--wide { grid-template-columns: repeat(4, minmax(0, 260px)); }
+  .detail { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1023px) {
+  .study__screens { grid-template-columns: repeat(2, minmax(0, 200px)); row-gap: 40px; }
+  .study__screens--wide { grid-template-columns: repeat(2, minmax(0, 260px)); }
+  /* Below this width the labels inside the drawing would be under 10px, so the list under it takes over. */
+  .diagram--stack text { display: none; }
+  .diagram-legend { display: grid; gap: 4px; }
+}
+
+@media (max-width: 799px) {
+  :root { --gutter: 24px; }
+  .home { display: block; }
+  .side-nav { width: auto; height: auto; gap: 8px; padding: 16px 24px; }
+  .side-nav__name p:not(.is-bright) { display: none; }
+  .side-nav__links { flex-direction: row; gap: 20px; }
+  .study__hero { padding: 40px var(--gutter); }
+  .study h1 { font-size: 34px; line-height: 43px; }
+  .study h2 { gap: 16px; font-size: 24px; line-height: 31px; }
+  .study__screens { margin-top: 40px; }
+  .study__pair { gap: 24px; }
+  .diagram--layers { margin: 10px 0; }
+  .study__strip--story img { flex-basis: calc(50% - 12px); }
+  .study__strip--pair img { flex-basis: 100%; }
+  .study__video video { border-radius: 12px; }
+  .intro { padding-top: 40px; }
+  .intro h1 { font-size: 48px; line-height: 60px; }
+  .intro p { font-size: 22px; line-height: 28px; }
+  .projects { grid-template-columns: minmax(0, 1fr); gap: 0; padding-right: 0; }
+  .project { padding-top: 40px; }
+  .details { margin-top: 56px; padding-right: 0; }
+  .detail { padding-right: var(--gutter); }
+  .recap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .project-nav { margin-top: 56px; }
+  .detail + .detail { margin-top: 32px; }
+  .contact { padding: 56px var(--gutter) 120px; }
+  .experiences li { grid-template-columns: 1fr auto; row-gap: 4px; }
+  .experiences li :first-child { grid-column: 1 / -1; }
+  .experiences li :not(:first-child) { color: var(--text-dim); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  :root { --slide-distance: 0px; }
+  *, *::before, *::after { transition: none !important; }
+  .js [data-reveal] { opacity: 1; translate: none; }
+  .project:hover .project__media > * { transform: none !important; }
+}
+
+/* ---------- Richer Memories, People-centric OS, Metaverse ---------- */
+.study__row--stack { flex-direction: column; gap: 0; }
+.study__row--stack p { flex: none; max-width: 497px; }
+figure.study__video { flex-direction: column; align-items: center; gap: 16px; margin: 10px 0 0; }
+.study__video figcaption { width: 1152px; max-width: 100%; font-size: 14px; line-height: 18px; }
+.study__video--hd video { aspect-ratio: 16 / 9; }
+.study__video--film video { aspect-ratio: 1152 / 491; border-radius: 0; }
+.study__screens--phones { grid-template-columns: repeat(4, minmax(0, 203px)); }
+.study__screens--duo { grid-template-columns: repeat(2, minmax(0, 566px)); }
+.study__screens--phones figure, .study__screens--duo figure { min-height: 0; padding-bottom: 24px; }
+.study__screens--phones img, .study__screens--duo img, .study__screens video { display: block; width: 100%; height: auto; border-radius: 20px; }
+.study__screens--clips video { aspect-ratio: 203 / 498; border-radius: 15px; background: #000; object-fit: cover; }
+.study__screens--outlined img { outline: 1px solid rgb(0 15 255 / 0.5); outline-offset: -1px; }
+.study__screens .study__copy { grid-column: span 2; align-self: start; max-width: 322px; }
+.study__row--feature > img { max-width: 100%; }
+.study__strip--round img, .study__strip--round video { border-radius: 20px; }
+.study__strip--round video { display: block; width: 231px; max-width: 100%; height: auto; aspect-ratio: 231 / 564; background: #000; object-fit: cover; }
+@media (max-width: 1279px) {
+  .study__screens--phones { grid-template-columns: repeat(4, minmax(0, 203px)); }
+  .study__screens--duo { grid-template-columns: repeat(2, minmax(0, 566px)); }
+}
+@media (max-width: 1023px) {
+  .study__screens--phones { grid-template-columns: repeat(2, minmax(0, 203px)); }
+  .study__screens--duo { grid-template-columns: minmax(0, 566px); row-gap: 40px; }
+  .study__strip--tight img { flex-basis: calc(33.333% - 16px); }
+}
+
+/* ---------- App-less Futures, Expressions, UI Animation Studies ---------- */
+.clip { display: block; width: 100%; min-width: 0; height: auto; background: #000; object-fit: cover; }
+.study__screens--trio { grid-template-columns: repeat(3, minmax(0, 361px)); }
+.study__screens--narrow { grid-template-columns: repeat(3, minmax(0, 289px)); }
+.study__screens--trio figure { min-height: 0; padding-bottom: 24px; }
+.study__screens--trio img { display: block; width: 100%; height: auto; }
+.study__screens--trio img + img { margin-top: 16px; }
+.study__screens + .study__screens, .study__strip + .study__strip { margin-top: 42px; }
+.study__screens figcaption h3 { margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 20px; }
+.study__strip--center { align-items: center; }
+.study__screens + .study__screens--spaced { margin-top: 118px; }
+.study__strip .clip, .study__row .clip { width: auto; }
+@media (max-width: 1279px) {
+  .study__screens--trio { grid-template-columns: repeat(3, minmax(0, 361px)); }
+  .study__screens--narrow { grid-template-columns: repeat(3, minmax(0, 289px)); }
+}
+@media (max-width: 799px) {
+  .study__screens--trio { grid-template-columns: minmax(0, 361px); row-gap: 40px; }
+  .study__screens--narrow { grid-template-columns: minmax(0, 289px); }
+  .study__strip--clips .clip { flex-basis: calc(50% - 12px) !important; }
+  .study__screens + .study__screens--spaced { margin-top: 64px; }
+}

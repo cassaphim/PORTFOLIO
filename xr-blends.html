@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XR Blends – Jamar Bromley</title>
+  <meta name="description" content="XR Blends: blending the physical room with a digital landscape as the wallpaper of an XR headset.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preload" href="assets/fonts/EuclidCircularB-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Entrance effects only apply when JS is available, so content is never stuck hidden. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <div class="home">
+    <header class="side-nav">
+      <div class="side-nav__name">
+        <p class="is-bright"><a href="index.html#intro">Jamar Bromley</a></p>
+        <p>Product Designer</p>
+        <p>New York</p>
+      </div>
+      <nav class="side-nav__links" aria-label="Main">
+        <a href="index.html#intro">Intro</a>
+        <a href="index.html#work" aria-current="true">Work</a>
+        <!-- Shown on desktop only. Add an href to each project once its page exists. -->
+        <div class="side-nav__projects">
+          <a href="ai-home.html">AI Home for Phone</a>
+          <a href="gemini.html">Gemini on the Z Flip</a>
+          <a href="xr-blends.html" aria-current="page">XR Blends</a>
+          <a href="richer-memories.html">Richer Memories</a>
+          <a href="people-centric-os.html">People-centric OS</a>
+          <a href="metaverse.html">Metaverse</a>
+          <a href="appless-futures.html">App-less Futures</a>
+          <a href="expressions.html">Expressions</a>
+          <a href="ui-animation-studies.html">UI Animation Studies</a>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="work-container study">
+      <header class="study__hero">
+        <p class="study__date" data-reveal>WINTER 2023</p>
+        <h1 data-reveal>XR Blends</h1>
+        <div class="study__text" data-reveal>
+          <p>A fellow CT and I were interested in reimagining what the wallpaper could be on a VR / XR headset. We wanted to blend the physical world with the digital by using various masking techniques.</p>
+        </div>
+      </header>
+
+      <div class="study__video" data-reveal>
+        <!-- data-src: the file is only fetched when the video nears the screen. -->
+        <video data-src="assets/video/xr-blends-study.mp4" poster="assets/images/xr-blends-vegetation.png" width="1152" height="677" controls muted loop playsinline preload="none" aria-label="Blended XR background study: footage from the headset moving between passthrough, blended and full VR"></video>
+      </div>
+
+      <section class="study__section">
+        <h2 data-reveal><span>01</span> <span>Moving between modes</span></h2>
+        <div class="study__row">
+          <p data-reveal>The prototype moves between 3 modes: complete passthrough, blended passthrough, and complete VR. We liked our office room because the window paneling helps accentuate the masking technique.</p>
+        </div>
+        <div class="study__strip study__strip--pair">
+          <img src="assets/images/xr-blends-alps.png" width="566" height="334" alt="Blended mode: the office window frames stay while the view outside becomes the Swiss Alps, with a browser window floating in front" loading="lazy" decoding="async" data-reveal>
+          <img src="assets/images/xr-blends-vegetation.png" width="566" height="334" alt="Blended mode with added vegetation and butterflies around the window frames" loading="lazy" decoding="async" data-reveal>
+        </div>
+      </section>
+
+      <footer class="study__footer study__footer--spaced">
+        <h2 data-reveal>Recap</h2>
+        <div class="recap">
+          <div data-reveal>
+            <h3>Problem</h3>
+            <p>How an immersive space could be utilized beyond just a wallpaper for XR headsets.</p>
+          </div>
+          <div data-reveal>
+            <h3>Research</h3>
+            <p>DScout survey with roughly 100 VR or XR headset owners across America to uncover use cases for wallpaper.</p>
+          </div>
+          <div data-reveal>
+            <h3>Impact</h3>
+            <p>Key injection of experience principles into product roadmap.</p>
+          </div>
+        </div>
+        <!-- main.js fills in the links from the project list in the side panel. -->
+        <nav class="project-nav" aria-label="Projects">
+          <a rel="prev">Previous<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+          <a rel="next">Next<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

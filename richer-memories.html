@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richer Memories – Jamar Bromley</title>
+  <meta name="description" content="Richer Memories: an immersive memory viewer that lets you relive photos and videos.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preload" href="assets/fonts/EuclidCircularB-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Entrance effects only apply when JS is available, so content is never stuck hidden. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <div class="home">
+    <header class="side-nav">
+      <div class="side-nav__name">
+        <p class="is-bright"><a href="index.html#intro">Jamar Bromley</a></p>
+        <p>Product Designer</p>
+        <p>New York</p>
+      </div>
+      <nav class="side-nav__links" aria-label="Main">
+        <a href="index.html#intro">Intro</a>
+        <a href="index.html#work" aria-current="true">Work</a>
+        <!-- Shown on desktop only. Add an href to each project once its page exists. -->
+        <div class="side-nav__projects">
+          <a href="ai-home.html">AI Home for Phone</a>
+          <a href="gemini.html">Gemini on the Z Flip</a>
+          <a href="xr-blends.html">XR Blends</a>
+          <a href="richer-memories.html" aria-current="page">Richer Memories</a>
+          <a href="people-centric-os.html">People-centric OS</a>
+          <a href="metaverse.html">Metaverse</a>
+          <a href="appless-futures.html">App-less Futures</a>
+          <a href="expressions.html">Expressions</a>
+          <a href="ui-animation-studies.html">UI Animation Studies</a>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="work-container study">
+      <header class="study__hero">
+        <p class="study__date" data-reveal>SUMMER 2023</p>
+        <h1 data-reveal>Richer Memories</h1>
+        <div class="study__text" data-reveal>
+          <p>This project investigated how the photo gallery could provide a richer experience to relive photos and videos.</p>
+        </div>
+      </header>
+
+      <figure class="study__video study__video--hd" data-reveal>
+        <video data-src="assets/video/memories-teaser.mp4" poster="assets/images/memories-teaser-poster.png" width="1152" height="648" controls muted loop playsinline preload="none" aria-label="Concept video introducing Memory Stream"></video>
+        <figcaption>Concept video as a project teaser.</figcaption>
+      </figure>
+
+      <section class="study__section">
+        <h2 data-reveal><span>01</span> <span>Core Function</span></h2>
+        <div class="study__row study__row--stack">
+          <p data-reveal>In partnership with a Creative Technologist, I designed an immersive memory viewer called Memory Stream. It pulls related media and files across the system based on semantic tags.</p>
+          <p data-reveal>It was built in Unity and runs on a Galaxy Z Flip 4.</p>
+        </div>
+        <div class="study__strip study__strip--round">
+          <video data-src="assets/video/memories-stream.mp4" poster="assets/images/memories-stream-poster.png" width="231" height="564" muted loop playsinline preload="none" aria-label="Screen recording of the Memory Stream prototype running on a phone" data-reveal></video>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>02</span> <span>World map</span></h2>
+        <div class="study__row study__row--stack">
+          <p data-reveal>Core interactions involve panning, two-finger zoom, and tapping for object selection.</p>
+        </div>
+        <div class="study__screens study__screens--phones study__screens--clips">
+          <figure data-reveal>
+            <video data-src="assets/video/memories-map-panning.mp4" poster="assets/images/memories-map-panning-poster.png" width="203" height="498" muted loop playsinline preload="none" aria-label="World map: panning across groups of memories"></video>
+            <figcaption>When panning, the memories sway with the motion of the pan.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <video data-src="assets/video/memories-map-environment.mp4" poster="assets/images/memories-map-environment-poster.png" width="203" height="498" muted loop playsinline preload="none" aria-label="World map: zooming into a group of memories"></video>
+            <figcaption>Zooming into a grouping reveals more content, full with ambient sounds and weather graphics.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <video data-src="assets/video/memories-map-zoom.mp4" poster="assets/images/memories-map-zoom-poster.png" width="203" height="498" muted loop playsinline preload="none" aria-label="World map: zooming further into a single memory"></video>
+            <figcaption>Zooming in reveals additional details like the messages sent, the notes written related to that event.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>03</span> <span>Visual explorations</span></h2>
+        <div class="study__strip study__strip--round study__strip--tight">
+          <img src="assets/images/memories-explore-1.png" width="185" height="419" alt="Visual exploration 1 of 5 for the memory viewer" loading="lazy" decoding="async" data-reveal>
+          <img src="assets/images/memories-explore-2.png" width="190" height="419" alt="Visual exploration 2 of 5 for the memory viewer" loading="lazy" decoding="async" data-reveal>
+          <img src="assets/images/memories-explore-3.png" width="189" height="419" alt="Visual exploration 3 of 5 for the memory viewer" loading="lazy" decoding="async" data-reveal>
+          <img src="assets/images/memories-explore-4.png" width="183" height="419" alt="Visual exploration 4 of 5 for the memory viewer" loading="lazy" decoding="async" data-reveal>
+          <img src="assets/images/memories-explore-5.png" width="185" height="419" alt="Visual exploration 5 of 5 for the memory viewer" loading="lazy" decoding="async" data-reveal>
+        </div>
+      </section>
+
+      <footer class="study__footer study__footer--spaced">
+        <h2 data-reveal>Recap</h2>
+        <div class="recap">
+          <div data-reveal>
+            <h3>Problem</h3>
+            <p>How immersive environments could help us relive memories captured on our devices.</p>
+          </div>
+          <div data-reveal>
+            <h3>Research</h3>
+            <p>A short survey with roughly 300+ participants to gather what they most cherished in memories and how technology could do more.</p>
+          </div>
+          <div data-reveal>
+            <h3>Impact</h3>
+            <p>Demonstration of Generative AI tools within future One UI. The memory feature was revealed during the October 2025 XR reveal event.</p>
+          </div>
+        </div>
+        <nav class="project-nav" aria-label="Projects">
+          <a rel="prev">Previous<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+          <a rel="next">Next<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

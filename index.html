@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jamar Bromley – Product Designer</title>
+  <meta name="description" content="Jamar Bromley is a product designer and innovation strategist in New York City, specializing in System UX and agentic UX.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preload" href="assets/fonts/EuclidCircularB-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Entrance effects only apply when JS is available, so content is never stuck hidden. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <!-- The side panel stays locked while everything inside .home scrolls. -->
+  <div class="home">
+    <header class="side-nav">
+      <div class="side-nav__name">
+        <p class="is-bright"><a href="#intro">Jamar Bromley</a></p>
+        <p>Product Designer</p>
+        <p>New York</p>
+      </div>
+      <nav class="side-nav__links" aria-label="Main">
+        <a href="#intro" aria-current="true">Intro</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="work-container">
+      <section class="intro" id="intro" tabindex="-1">
+        <h1 data-reveal>Hello :)</h1>
+        <p data-reveal>I’m a product designer and innovation strategist here in New York City. I specialize in System UX and now agentic UX, with past experiences in automotive and robotics.</p>
+      </section>
+
+      <section class="projects" id="work" tabindex="-1" aria-label="Work">
+        <!-- To add a project, copy one <a class="project"> block. Add an href to make it a link. -->
+        <a class="project" href="ai-home.html" data-reveal>
+          <div class="project__media project__media--phones">
+            <img class="back" src="assets/images/ai-home-back.png" width="360" height="840" alt="" loading="lazy" decoding="async">
+            <img class="front" src="assets/images/ai-home-front.png" width="360" height="840" alt="AI home screen concept on a phone" loading="lazy" decoding="async">
+          </div>
+          <h2>AI Home for Phone</h2>
+          <p>System UX Concept</p>
+          <p>2024</p>
+        </a>
+
+        <a class="project" href="gemini.html" data-reveal>
+          <div class="project__media project__media--flips">
+            <img class="back" src="assets/images/z-flip-back.png" width="1090" height="1246" alt="" loading="lazy" decoding="async">
+            <img class="front" src="assets/images/z-flip-front.png" width="1090" height="1246" alt="Gemini on the Galaxy Z Flip cover screen" loading="lazy" decoding="async">
+          </div>
+          <h2>Gemini on the Z Flip</h2>
+          <p>System UX Concept</p>
+          <p>2024</p>
+        </a>
+
+        <a class="project" href="xr-blends.html" data-reveal>
+          <div class="project__media project__media--full">
+            <img src="assets/images/xr-blends-poster.png" width="720" height="720" alt="A browser window floating in a mountain landscape, seen through an XR headset" loading="lazy" decoding="async">
+            <!-- data-src: the file is only fetched when the card nears the screen. -->
+            <video data-src="assets/video/xr-blends.mp4" width="720" height="720" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+          <h2>XR Blends</h2>
+          <p>XR Headset demo</p>
+          <p>2023</p>
+        </a>
+
+        <a class="project" href="richer-memories.html" data-reveal>
+          <div class="project__media project__media--memories">
+            <img class="back" src="assets/images/richer-memories-back-poster.png" width="360" height="884" alt="" loading="lazy" decoding="async">
+            <video class="back" data-src="assets/video/richer-memories-back.mp4" width="360" height="884" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <img class="front" src="assets/images/richer-memories-front-poster.png" width="360" height="884" alt="Photo gallery on a phone showing a memory titled Autumn in Central Park" loading="lazy" decoding="async">
+            <video class="front" data-src="assets/video/richer-memories-front.mp4" width="360" height="884" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+          <h2>Richer Memories</h2>
+          <p>Photo Gallery Concept</p>
+          <p>2023</p>
+        </a>
+
+        <a class="project" href="people-centric-os.html" data-reveal>
+          <div class="project__media project__media--people">
+            <img class="back" src="assets/images/people-os-back.png" width="720" height="1760" alt="" loading="lazy" decoding="async">
+            <img class="front" src="assets/images/people-os-front.png" width="1080" height="2640" alt="Contact-themed phone lock screens designed around people" loading="lazy" decoding="async">
+          </div>
+          <h2>People-centric OS</h2>
+          <p>System UX Concept</p>
+          <p>2023</p>
+        </a>
+
+        <a class="project" href="metaverse.html" data-reveal>
+          <div class="project__media project__media--wide">
+            <img src="assets/images/metaverse-poster.png" width="768" height="816" alt="Glowing red flowers in a dark virtual forest" loading="lazy" decoding="async">
+            <video data-src="assets/video/metaverse.mp4" width="768" height="816" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+          <h2>Metaverse</h2>
+          <p>XR System UX Concept</p>
+          <p>2022</p>
+        </a>
+
+        <a class="project" href="appless-futures.html" data-reveal>
+          <div class="project__media project__media--appless">
+            <img src="assets/images/appless-futures.png" width="2152" height="1244" alt="Chat messages and media floating above a sofa in a blue living room" loading="lazy" decoding="async">
+          </div>
+          <h2>App-less Futures</h2>
+          <p>XR System UX Concept</p>
+          <p>2021</p>
+        </a>
+
+        <a class="project" href="expressions.html" data-reveal>
+          <div class="project__media project__media--expressions">
+            <img class="back" src="assets/images/expressions-back.png" width="360" height="760" alt="" loading="lazy" decoding="async">
+            <video class="back" data-src="assets/video/expressions-back.mp4" width="360" height="760" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <img class="front" src="assets/images/expressions-front.png" width="360" height="760" alt="Phone messaging screens with expressive avatars" loading="lazy" decoding="async">
+            <video class="front" data-src="assets/video/expressions-front.mp4" width="360" height="760" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+          <h2>Expressions</h2>
+          <p>UX Concept</p>
+          <p>2020</p>
+        </a>
+
+        <a class="project" href="ui-animation-studies.html" data-reveal>
+          <div class="project__media project__media--ui">
+            <img class="back" src="assets/images/ui-animation-back.png" width="356" height="752" alt="" loading="lazy" decoding="async">
+            <video class="back" data-src="assets/video/ui-animation-back.mp4" width="356" height="752" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <img class="front" src="assets/images/ui-animation-front.png" width="360" height="760" alt="Phone home screens from app launch animation studies" loading="lazy" decoding="async">
+            <video class="front" data-src="assets/video/ui-animation-front.mp4" width="360" height="760" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+          <h2>UI Animation Studies</h2>
+          <p>Motion Design</p>
+          <p>2020</p>
+        </a>
+      </section>
+
+      <div class="details" id="about" tabindex="-1">
+        <section class="detail">
+          <h2 data-reveal>About</h2>
+          <div class="bio" data-reveal>
+            <p>I’m a Japanese / Jamaican designer born in Tokyo. I have fond memories of ’90s Japan — from the launch of Pokémon, to all the awesome toys and video games!<br> I love tarot, movies, and sweet treats.</p>
+            <p>BA — Yale University<br> MFA — Rhode Island School of Design</p>
+          </div>
+        </section>
+
+        <section class="detail">
+          <h2 data-reveal>Experiences</h2>
+          <ul class="experiences">
+            <li data-reveal><span>Samsung Research America</span><span>Senior Staff Designer</span><span>2019 – Current</span></li>
+            <li data-reveal><span>Piaggio Fast Forward</span><span>Lead Designer</span><span>2015 – 2019</span></li>
+          </ul>
+        </section>
+
+        <section class="detail">
+          <h2 data-reveal>Awards and Patents</h2>
+          <div class="records">
+            <ul>
+              <li data-reveal><p>Samsung MX Innovation Prize 2025</p><p class="dim">System UX: Gold Prize — Product Design</p></li>
+              <li data-reveal><p>Red Dot Design Award 2020</p><p class="dim">gita Robot: Product Design</p></li>
+              <li data-reveal><p>Muse Design Awards 2020</p><p class="dim">gita Robot: Platinum — Product Design</p></li>
+              <li data-reveal><p>Muse Design Awards 2020</p><p class="dim">gita Robot: Silver — Packaging Design</p></li>
+              <li data-reveal><p>The Design Museum: Beazley Designs of the Year 2017</p><p class="dim">gita Robot: Platinum — Product Design</p></li>
+              <li data-reveal><p>Graphic Design USA 2020</p><p class="dim">gita Robot: American Package Design Award</p></li>
+              <li data-reveal><p>Dieline Awards 2020</p><p class="dim">gita Robot: The World’s Best Packaging</p></li>
+            </ul>
+            <ul>
+              <li data-reveal>
+                <p>US Patent</p>
+                <ul>
+                  <li>Post-call Image Sharing via Secondary Display of Electronic Device</li>
+                  <li>Utilizing Generative Artificial Intelligence (AI) within the Context of Collaborative Wallpaper as a Communication Platform</li>
+                  <li>Techniques for Connecting Related Information and Creating Content Including Memory Services</li>
+                  <li>Utilizing a Folding Electronic Device to Invoke an Artificial Intelligence (AI) Agent</li>
+                </ul>
+                <p class="dim">Samsung</p>
+              </li>
+              <li data-reveal>
+                <p>US Patent</p>
+                <ul>
+                  <li>Vehicle having non-axial drive and stabilization system (+3 additional patents)</li>
+                  <li>Wheel design for robotic vehicle</li>
+                  <li>Vehicle design for robotic vehicle</li>
+                </ul>
+                <p class="dim">Piaggio Fast Forward</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <section class="contact" id="contact" tabindex="-1">
+        <h2 data-reveal>Open to connect</h2>
+        <a href="mailto:jamar.bromley@gmail.com" data-reveal>Email</a>
+        <a href="https://www.linkedin.com/in/jamarbromley" target="_blank" rel="noopener" data-reveal>LinkedIn</a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

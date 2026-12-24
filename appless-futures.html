@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App-less Futures – Jamar Bromley</title>
+  <meta name="description" content="App-less Futures: an app-less system UI for XR that surfaces app functions and data as objects.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preload" href="assets/fonts/EuclidCircularB-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Entrance effects only apply when JS is available, so content is never stuck hidden. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <div class="home">
+    <header class="side-nav">
+      <div class="side-nav__name">
+        <p class="is-bright"><a href="index.html#intro">Jamar Bromley</a></p>
+        <p>Product Designer</p>
+        <p>New York</p>
+      </div>
+      <nav class="side-nav__links" aria-label="Main">
+        <a href="index.html#intro">Intro</a>
+        <a href="index.html#work" aria-current="true">Work</a>
+        <!-- Shown on desktop only. Add an href to each project once its page exists. -->
+        <div class="side-nav__projects">
+          <a href="ai-home.html">AI Home for Phone</a>
+          <a href="gemini.html">Gemini on the Z Flip</a>
+          <a href="xr-blends.html">XR Blends</a>
+          <a href="richer-memories.html">Richer Memories</a>
+          <a href="people-centric-os.html">People-centric OS</a>
+          <a href="metaverse.html">Metaverse</a>
+          <a href="appless-futures.html" aria-current="page">App-less Futures</a>
+          <a href="expressions.html">Expressions</a>
+          <a href="ui-animation-studies.html">UI Animation Studies</a>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="work-container study">
+      <header class="study__hero">
+        <p class="study__date" data-reveal>SUMMER 2021</p>
+        <h1 data-reveal>App-less Futures</h1>
+        <div class="study__text" data-reveal>
+          <p>I had the pleasure to direct this project with ustwo Studios in New York City. We explored an app-less system UI that broke apart apps and surfaced their functions and data on a system’s top level, primarily for an XR headset device.</p>
+        </div>
+      </header>
+
+      <section class="study__section">
+        <h2 data-reveal><span>01</span> <span>Reframing data</span></h2>
+        <div class="study__row study__row--stack">
+          <p data-reveal>We used the metaphor of malleability within XR to describe a mental model of how data could be physically manipulated. Any piece of data within the system UI could become an object, malleable, editable, and placed into larger functions or structures.</p>
+        </div>
+        <div class="study__row study__row--feature">
+          <img src="assets/images/appless-reframing.png" width="712" height="520" alt="Data from apps shown as physical objects that can be picked up and rearranged" loading="lazy" decoding="async" style="flex-basis: 712px" data-reveal>
+          <div class="study__copy study__copy--narrow" data-reveal>
+            <h3>Core Function</h3>
+            <p>We defined two key organizational objects: structures which hold and help reorganize data based on user behavior, and tools, which are physicalized extractions of popular functions within apps.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>02</span> <span>Structures</span></h2>
+        <div class="study__row study__row--stack">
+          <p data-reveal>3 primary structures focused on productivity, communication, and life organization.</p>
+        </div>
+        <div class="study__screens study__screens--trio">
+          <figure data-reveal>
+            <img src="assets/images/appless-structure-1.png" width="361" height="209" alt="A pegboard holding widgets" loading="lazy" decoding="async">
+            <figcaption><h3>Pegboards</h3><p>Structures to help organize widgets and data based on a specific task or workflow</p></figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-structure-2.png" width="361" height="209" alt="An amoeba-shaped space shared by several people" loading="lazy" decoding="async">
+            <figcaption><h3>Amoebas</h3><p>Structures to share content and applications among multiple users</p></figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-structure-3.png" width="361" height="209" alt="A calendar made of shelves" loading="lazy" decoding="async">
+            <figcaption><h3>Calendar</h3><p>Structures to organize data and activities based on time</p></figcaption>
+          </figure>
+        </div>
+        <div class="study__screens study__screens--trio study__screens--spaced">
+          <figure data-reveal>
+            <img src="assets/images/appless-demo-1a.png" width="361" height="213" alt="HoloLens demo: digital objects placed around a room" loading="lazy" decoding="async">
+            <img src="assets/images/appless-demo-1b.png" width="361" height="213" alt="HoloLens demo: a custom widget board" loading="lazy" decoding="async">
+            <figcaption>These Hololens demos showed how a user could decorate a space with digital objects, as well as create their own custom widget boards connected to their IoT devices</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-demo-2a.png" width="361" height="213" alt="Demo of sharing media inside an Amoeba" loading="lazy" decoding="async">
+            <img src="assets/images/appless-demo-2b.png" width="361" height="213" alt="Illustration of people sharing music, messages and screens" loading="lazy" decoding="async">
+            <figcaption>These demos and illustrations show how sharing music, messages, media, and personal screens could work and feel within an Amoeba</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-demo-3a.png" width="361" height="213" alt="Demo of the calendar structure" loading="lazy" decoding="async">
+            <img src="assets/images/appless-demo-3b.png" width="361" height="213" alt="Illustration of a calendar date pulled out as a shelf" loading="lazy" decoding="async">
+            <figcaption>Each date on the calendar serves as a removable shelf that contained all the content needed for the day</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>03</span> <span>Tools</span></h2>
+        <div class="study__row study__row--stack">
+          <p data-reveal>Alongside structures, I did a personal investigation on digital tools which are extracted functions from system UI that are surfaced to the user as AR objects.</p>
+        </div>
+        <div class="study__screens study__screens--trio">
+          <figure data-reveal>
+            <img src="assets/images/appless-tool-1.png" width="361" height="257" alt="Stamp tool" loading="lazy" decoding="async">
+            <figcaption><h3>Stamp Tool</h3><p>functions as an extension of the clip board, allowing people to copy and paste data effortlessly, or in more creative applications, duplicate 3D objects or collect 3D assets from other metaverse spaces.</p></figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-tool-2.png" width="361" height="257" alt="Knife tool cutting a video timeline" loading="lazy" decoding="async">
+            <figcaption><h3>Knife Tool</h3><p>functions as a tool to splice, cut, or edit and changes its function based on the file type. In the example above, when the knife tool is used to make an incision on a video timeline, the tool automatically exports a screen capture or gif based on the number of cuts.</p></figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-tool-3.png" width="361" height="257" alt="Pin tool dropped on a map" loading="lazy" decoding="async">
+            <figcaption><h3>Pin Tool</h3><p>could aggregate functions across various apps that centered around location data. Dropping the pin tool on a busy corner in Chelsea would provide information to rideshare apps, restaurant reviews, as well as spatially leaving comments for friends</p></figcaption>
+          </figure>
+        </div>
+        <div class="study__screens study__screens--trio">
+          <figure data-reveal>
+            <img src="assets/images/appless-storage-1.png" width="361" height="254" alt="A digital shelf holding tools" loading="lazy" decoding="async">
+            <figcaption>These illustrations investigated how tools could be managed and stored. The image above shows a digital shelf that could be invoked with a special gesture or button.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-storage-2.png" width="361" height="254" alt="A pop-up menu of tools" loading="lazy" decoding="async">
+            <figcaption>Above shows a pop-up menu that could be accessed with a special gesture.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/appless-storage-3.png" width="361" height="254" alt="Tools tethered to a glove on the user’s hand" loading="lazy" decoding="async">
+            <figcaption>This last image illustrates a power-glove like ergonomic design where the tools are tethered to the user’s hand for easier access.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>04</span> <span>Microsoft Hololens Demo</span></h2>
+        <div class="study__row study__row--stack">
+          <p data-reveal>A fellow CT and I created a demo to show how structures and tools could work. The demo is built in Unity Engine and I helped create the 3D assets, materials, and visual effects.</p>
+        </div>
+        <div class="study__strip">
+          <video class="clip" data-src="assets/video/appless-hololens-demo.mp4" poster="assets/images/appless-hololens-demo-poster.png" width="1152" height="648" style="flex: 0 1 1152px; max-width: min(1152px, 100%); aspect-ratio: 16 / 9; border-radius: 20px;" controls muted loop playsinline preload="none" aria-label="HoloLens demo of structures and tools" data-reveal></video>
+        </div>
+      </section>
+
+      <footer class="study__footer study__footer--spaced">
+        <h2 data-reveal>Recap</h2>
+        <div class="recap">
+          <div data-reveal>
+            <h3>Problem</h3>
+            <p>Tasked with working with a design agency to investigate new interaction paradigms in the world of XR.</p>
+          </div>
+          <div data-reveal>
+            <h3>Research</h3>
+            <p>Conducted research with content creators to better understand their needs which revealed that editing content was the most painful part of the process.</p>
+          </div>
+          <div data-reveal>
+            <h3>Impact</h3>
+            <p>Dramatic shift of organizational philosophy about how interface designs for new form factors shouldn’t be direct ports of existing paradigms.</p>
+          </div>
+        </div>
+        <nav class="project-nav" aria-label="Projects">
+          <a rel="prev">Previous<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+          <a rel="next">Next<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

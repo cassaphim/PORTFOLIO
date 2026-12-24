@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Home for Phone – Jamar Bromley</title>
+  <meta name="description" content="AI Home for Phone: a system UX concept that breaks app information up and distributes it across personalized homepages.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preload" href="assets/fonts/EuclidCircularB-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Entrance effects only apply when JS is available, so content is never stuck hidden. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <div class="home">
+    <header class="side-nav">
+      <div class="side-nav__name">
+        <p class="is-bright"><a href="index.html#intro">Jamar Bromley</a></p>
+        <p>Product Designer</p>
+        <p>New York</p>
+      </div>
+      <nav class="side-nav__links" aria-label="Main">
+        <a href="index.html#intro">Intro</a>
+        <a href="index.html#work" aria-current="true">Work</a>
+        <!-- Shown on desktop only. Add an href to each project once its page exists. -->
+        <div class="side-nav__projects">
+          <a href="ai-home.html" aria-current="page">AI Home for Phone</a>
+          <a href="gemini.html">Gemini on the Z Flip</a>
+          <a href="xr-blends.html">XR Blends</a>
+          <a href="richer-memories.html">Richer Memories</a>
+          <a href="people-centric-os.html">People-centric OS</a>
+          <a href="metaverse.html">Metaverse</a>
+          <a href="appless-futures.html">App-less Futures</a>
+          <a href="expressions.html">Expressions</a>
+          <a href="ui-animation-studies.html">UI Animation Studies</a>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="work-container study">
+      <header class="study__hero">
+        <p class="study__date" data-reveal>WINTER 2024</p>
+        <h1 data-reveal>AI Home for Phone</h1>
+        <div class="study__text" data-reveal>
+          <p>This project investigated how information within apps could be broken up and distributed across personalized homepages on a smartphone device.</p>
+          <p>Each homepage would be thematic, aggregating content based on a particular lifestyle pillar like entertainment or communication.</p>
+        </div>
+      </header>
+
+      <section class="study__section">
+        <h2 data-reveal><span>01</span> <span>Core Function</span></h2>
+        <div class="study__row study__row--figure">
+          <svg class="diagram diagram--layers" viewBox="-6 -34 2220 1700" role="img" aria-label="Diagram: information from four apps flows up into AI Home, then on to the lock screen and the always-on display (AOD)">
+              <defs>
+                <linearGradient id="layer-app" x1=".35" y1="0" x2=".65" y2="1"><stop stop-color="#ffd27a" stop-opacity="0.95"/><stop offset="1" stop-color="#eb9a30" stop-opacity="0.8"/></linearGradient>
+                <linearGradient id="layer-ai" x1=".35" y1="0" x2=".65" y2="1"><stop stop-color="#e6b8ff" stop-opacity="0.85"/><stop offset="1" stop-color="#8a3ffc" stop-opacity="0.8"/></linearGradient>
+                <linearGradient id="layer-screen" x1=".35" y1="0" x2=".65" y2="1"><stop stop-color="#b9d6ff" stop-opacity="0.5"/><stop offset="1" stop-color="#4f8fe6" stop-opacity="0.38"/></linearGradient>
+              </defs>
+              <g class="layer layer--ai" transform="translate(0 442)"><path d="M20 525H565C585 525 605 518 621 506L1229 37C1246 24 1237 1 1216 1H675C655 1 634 8 618 20L9 489C-8 502 0 525 20 525Z"/><text x="1300" y="52">AI HOME</text></g>
+              <g class="layer layer--lock" transform="translate(0 178)"><path d="M20 525H565C585 525 605 518 621 506L1229 37C1246 24 1237 1 1216 1H675C655 1 634 8 618 20L9 489C-8 502 0 525 20 525Z"/><text x="1300" y="52">LOCK SCREEN</text></g>
+              <g class="layer layer--aod"><path d="M20 525H565C585 525 605 518 621 506L1229 37C1246 24 1237 1 1216 1H675C655 1 634 8 618 20L9 489C-8 502 0 525 20 525Z"/><text x="1300" y="52">AOD</text></g>
+              <path class="card" style="--x: 1416px; --i: 3" d="M20 1533H345C368 1533 388 1526 405 1513L781 1223C798 1210 790 1189 770 1189H440C420 1189 400 1196 385 1208L10 1500C-6 1513 2 1533 20 1533Z"/>
+              <path class="card" style="--x: 944px; --i: 2" d="M20 1533H345C368 1533 388 1526 405 1513L781 1223C798 1210 790 1189 770 1189H440C420 1189 400 1196 385 1208L10 1500C-6 1513 2 1533 20 1533Z"/>
+              <path class="card" style="--x: 472px; --i: 1" d="M20 1533H345C368 1533 388 1526 405 1513L781 1223C798 1210 790 1189 770 1189H440C420 1189 400 1196 385 1208L10 1500C-6 1513 2 1533 20 1533Z"/>
+              <path class="card" style="--x: 0px; --i: 0" d="M20 1533H345C368 1533 388 1526 405 1513L781 1223C798 1210 790 1189 770 1189H440C420 1189 400 1196 385 1208L10 1500C-6 1513 2 1533 20 1533Z"/>
+              <text class="apps" x="4" y="1650">APPS</text>
+              <path class="line feed" d="M425 1323V830" pathLength="1"/>
+              <path class="line feed" d="M912 1330V1175C912 1120 868 1076 812 1076H495C456 1076 425 1045 425 1006V830" pathLength="1"/>
+              <path class="line feed" d="M1419 1322V1175C1419 1120 1375 1076 1319 1076H495C456 1076 425 1045 425 1006V830" pathLength="1"/>
+              <path class="line feed" d="M1871 1314V1175C1871 1120 1827 1076 1771 1076H495C456 1076 425 1045 425 1006V830" pathLength="1"/>
+              <path class="head feed" style="--from: 493px" d="M425 804L447 842H403Z"/>
+              <path class="line to-lock" d="M425 765V605" pathLength="1"/>
+              <path class="head to-lock" style="--from: 160px" d="M425 579L447 617H403Z"/>
+              <path class="line to-aod" d="M425 540V345" pathLength="1"/>
+              <path class="head to-aod" style="--from: 195px" d="M425 319L447 357H403Z"/>
+            </svg>
+          <p data-reveal>The AI Home serves as an intermediary layer between app data and the user. It aggregates information and can do tasks for the user without the need of jumping into individual apps.</p>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <div class="study__row study__row--figure study__row--center">
+          <svg class="diagram diagram--categories" viewBox="0 0 612 358" role="img" aria-label="Diagram: app information branches into entertainment, people, finances, health, location, time, memory and events">
+            <g class="source"><rect x=".5" y="62.5" width="109" height="53" rx="9.5"/><text x="55" y="85">App<tspan x="55" dy="18">Information</tspan></text></g>
+            <g style="--i: 0">
+              <path class="line" d="M110 89C155.6 89 141.4 18 187 18" pathLength="1"/>
+              <path class="tip" d="M187 18l-6 -3.5v7z"/>
+              <g class="category"><rect x="187.5" y="0.5" width="130" height="35" rx="9.5"/><text x="252.5" y="23">Entertainment</text></g>
+            </g>
+            <g style="--i: 1">
+              <path class="line" d="M110 89C172 89 167 64 229 64" pathLength="1"/>
+              <path class="tip" d="M229 64l-6 -3.5v7z"/>
+              <g class="category"><rect x="229.5" y="46.5" width="130" height="35" rx="9.5"/><text x="294.5" y="69">People</text></g>
+            </g>
+            <g style="--i: 2">
+              <path class="line" d="M110 89C192.6 89 188.4 110 271 110" pathLength="1"/>
+              <path class="tip" d="M271 110l-6 -3.5v7z"/>
+              <g class="category"><rect x="271.5" y="92.5" width="130" height="35" rx="9.5"/><text x="336.5" y="115">Finances</text></g>
+            </g>
+            <g style="--i: 3">
+              <path class="line" d="M110 89C218.2 89 204.8 156 313 156" pathLength="1"/>
+              <path class="tip" d="M313 156l-6 -3.5v7z"/>
+              <g class="category"><rect x="313.5" y="138.5" width="130" height="35" rx="9.5"/><text x="378.5" y="161">Health</text></g>
+            </g>
+            <g style="--i: 4">
+              <path class="line" d="M110 89C243.8 89 221.2 202 355 202" pathLength="1"/>
+              <path class="tip" d="M355 202l-6 -3.5v7z"/>
+              <g class="category"><rect x="355.5" y="184.5" width="130" height="35" rx="9.5"/><text x="420.5" y="207">Location</text></g>
+            </g>
+            <g style="--i: 5">
+              <path class="line" d="M110 89C269.4 89 237.6 248 397 248" pathLength="1"/>
+              <path class="tip" d="M397 248l-6 -3.5v7z"/>
+              <g class="category"><rect x="397.5" y="230.5" width="130" height="35" rx="9.5"/><text x="462.5" y="253">Time</text></g>
+            </g>
+            <g style="--i: 6">
+              <path class="line" d="M110 89C295 89 254 294 439 294" pathLength="1"/>
+              <path class="tip" d="M439 294l-6 -3.5v7z"/>
+              <g class="category"><rect x="439.5" y="276.5" width="130" height="35" rx="9.5"/><text x="504.5" y="299">Memory</text></g>
+            </g>
+            <g style="--i: 7">
+              <path class="line" d="M110 89C320.6 89 270.4 340 481 340" pathLength="1"/>
+              <path class="tip" d="M481 340l-6 -3.5v7z"/>
+              <g class="category"><rect x="481.5" y="322.5" width="130" height="35" rx="9.5"/><text x="546.5" y="345">Events</text></g>
+            </g>
+          </svg>
+          <p data-reveal>Based on user research, I learned that information within the device would be best aggregated and presented to align with lifestyle and what’s important to each user.</p>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>02</span> <span>Making Home more personal</span></h2>
+        <div class="study__row">
+          <p data-reveal>AI Home gives the user the superpower to organize their life based on their lifestyle and mental model.</p>
+        </div>
+        <div class="study__screens">
+          <figure data-reveal>
+            <img src="assets/images/ai-home-front.png" width="360" height="840" alt="People home screen" loading="lazy" decoding="async">
+            <figcaption>A centralized space for all your communications.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/ai-home-entertainment.png" width="360" height="840" alt="Entertainment home screen" loading="lazy" decoding="async">
+            <figcaption>Build custom interactions for your hobbies and interests.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/ai-home-back.png" width="360" height="840" alt="Photos home screen" loading="lazy" decoding="async">
+            <figcaption>Assign tasks and research projects to agents to carry out on your behalf.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/ai-home-maps.png" width="360" height="840" alt="Maps home screen" loading="lazy" decoding="async">
+            <figcaption>Maps can be more useful by aggregating anything that uses location and time like shipping or delivery data.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>03</span> <span>System Components</span></h2>
+        <div class="study__row">
+          <p data-reveal>Overview of the various system components one would find in the People Home.</p>
+        </div>
+        <div class="study__screens">
+          <figure data-reveal>
+            <img src="assets/images/ai-home-front.png" width="360" height="840" alt="People home screen with messages from Trevor" loading="lazy" decoding="async">
+            <figcaption>Messages are grouped by contacts rather than apps. Have one component for multiple channels of communication.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/ai-home-agent.png" width="360" height="840" alt="People home screen with a “How can I help?” bar along the bottom" loading="lazy" decoding="async">
+            <figcaption>An agent is always available for help or questions with the bottom invocation bar.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/ai-home-tasks.png" width="360" height="840" alt="Task panel open, listing reminders and common apps" loading="lazy" decoding="async">
+            <figcaption>Tasks related to the space and easy access to suggested apps are available on each page.</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="assets/images/ai-home-spaces.png" width="360" height="840" alt="Navigation screen with People, Entertainment, Photos and Maps spaces" loading="lazy" decoding="async">
+            <figcaption>Tapping the home button next to the AI messaging module opens navigation to other spaces as well as to the app shelf.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="study__section study__section--tasks">
+        <h2 data-reveal><span>04</span> <span>Assign tasks to your agent</span></h2>
+        <div class="study__row">
+          <p data-reveal>The user can assign tasks for AI to complete like researching the best photo processing apps for their photo collection.</p>
+        </div>
+        <div class="study__row study__row--phones">
+          <p data-reveal>While the user is sleeping or the device is charging, AI can do research and present findings by the time the user wakes up or grabs their phone.</p>
+          <div class="study__pair" data-reveal>
+            <img src="assets/images/ai-home-photos.png" width="360" height="840" alt="Photos home screen with a photo filter research task" loading="lazy" decoding="async">
+            <img src="assets/images/ai-home-photo-research.png" width="360" height="840" alt="Photo filter research results with buttons to remove or keep the apps" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </section>
+
+      <section class="study__section">
+        <h2 data-reveal><span>05</span> <span>AI can find the app for that</span></h2>
+        <div class="study__row">
+          <p data-reveal>Sometimes we find ourselves in a predicament that could be solved with the perfect app. We just didn’t know.</p>
+        </div>
+        <div class="study__row study__row--phones study__row--slideshow">
+          <div class="study__copy" data-reveal>
+            <p>In this scenario, a user is searching for the perfect parking spot. They open their Map Home and search for a spot.</p>
+            <p>AI discovers that with the right app, the user could save more, and prompts the user to download special parking apps to take advantage of the savings.</p>
+          </div>
+          <!-- To add a step, add an image, a caption and a number in the same position. -->
+          <figure class="slideshow" data-reveal>
+            <div class="slideshow__images">
+              <div class="is-active"><img src="assets/images/ai-home-maps.png" width="360" height="840" alt="Map Home screen" loading="lazy" decoding="async"></div>
+              <div><img src="assets/images/ai-home-parking-search.png" width="360" height="840" alt="Typing “parking” into the search bar" loading="lazy" decoding="async"></div>
+              <div><img src="assets/images/ai-home-parking-options.png" width="360" height="840" alt="AI suggests parking apps that would save money" loading="lazy" decoding="async"></div>
+              <div><img src="assets/images/ai-home-parking-account.png" width="360" height="840" alt="Progress screen while accounts are created" loading="lazy" decoding="async"></div>
+              <div><img src="assets/images/ai-home-parking-booked.png" width="360" height="840" alt="Booked garage with a Start navigation button" loading="lazy" decoding="async"></div>
+              <div><img src="assets/images/ai-home-parking-qr.png" width="360" height="840" alt="Lock screen showing the parking QR code" loading="lazy" decoding="async"></div>
+            </div>
+            <figcaption class="slideshow__captions">
+              <span class="is-active">User navigates to the Map Home.</span>
+              <span>They search for parking.</span>
+              <span>AI finds alternatives with the use of special apps and asks for user permission to download apps.</span>
+              <span>AI proceeds with account creation.</span>
+              <span>It finds and books the parking and offers navigation to the garage.</span>
+              <span>When nearby, the QR code automatically displays on the Lock screen for easy access.</span>
+            </figcaption>
+            <div class="slideshow__status" aria-hidden="true">
+              <span><span class="slideshow__number"><span class="is-active">1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></span> – 6</span>
+              <svg class="slideshow__timer" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5"/><circle class="wedge" cx="8" cy="8" r="2.5" pathLength="1"/></svg>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <footer class="study__footer">
+        <h2 data-reveal>Recap</h2>
+        <div class="recap">
+          <div data-reveal>
+            <h3>Problem</h3>
+            <p>Current System UX is designed for navigating apps, not concepts.</p>
+          </div>
+          <div data-reveal>
+            <h3>Research</h3>
+            <p>User research revealed that people mentally organize information thematically while our systems are restricted to only app organization.</p>
+          </div>
+          <div data-reveal>
+            <h3>Impact</h3>
+            <p>Created a new paradigm for restructuring One UI for its future product roadmap that was further reinforced with user testing.</p>
+          </div>
+        </div>
+        <!-- main.js fills in the links from the project list in the side panel. -->
+        <nav class="project-nav" aria-label="Projects">
+          <a rel="prev">Previous<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+          <a rel="next">Next<svg viewBox="0 0 90 38" aria-hidden="true"><rect class="outline" x=".5" y=".5" width="89" height="37" rx="18.5"/><rect class="outline-draw" x=".5" y=".5" width="89" height="37" rx="18.5" pathLength="1"/></svg></a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
