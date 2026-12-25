@@ -564,6 +564,11 @@ figure.study__video { flex-direction: column; align-items: center; gap: 16px; ma
 .study__row--feature > img { max-width: 100%; }
 .study__strip--round img, .study__strip--round video { border-radius: 20px; }
 .study__strip--round video { display: block; width: 231px; max-width: 100%; height: auto; aspect-ratio: 231 / 564; background: #000; object-fit: cover; }
+.study__row--media .study__col { flex: 0 1 497px; min-width: 0; }
+.study__row--media .study__col p { font-size: 16px; line-height: 20px; }
+.study__row--media h2 { margin-bottom: 0; }
+.study__row--media .study__col p + p { margin-top: 16px; }
+.study__row--media > video { display: block; flex: 0 1 231px; min-width: 0; width: 231px; max-width: 100%; height: auto; aspect-ratio: 231 / 564; border-radius: 20px; background: #000; object-fit: cover; }
 @media (max-width: 1279px) {
   .study__screens--phones { grid-template-columns: repeat(4, minmax(0, 203px)); }
   .study__screens--duo { grid-template-columns: repeat(2, minmax(0, 566px)); }
